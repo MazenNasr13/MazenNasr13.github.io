@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mazen Mohamed Nasr – Flutter / Mobile Software Engineer</title>
+<meta name="description" content="Portfolio of Mazen Mohamed Nasr, a Flutter software engineer building production mobile apps.">
+<style>
+:root{
+  --bg:#ffffff; --surface:#f5f7fa; --text:#14181f; --muted:#5b6575;
+  --border:#e2e6ed; --accent:#2563eb; --accent-text:#ffffff; --chip:#e8eefc;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e1116; --surface:#161b22; --text:#e8ecf2; --muted:#98a2b3;
+    --border:#262d38; --accent:#5b9dff; --accent-text:#0b1220; --chip:#1c2a44;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);
+  font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.6}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:5}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:56px}
+nav strong{font-size:1.05rem}
+nav a{margin-left:18px;color:var(--muted);font-size:.95rem}
+nav a:hover{color:var(--text);text-decoration:none}
+.hero{padding:72px 0 48px}
+.hero h1{font-size:clamp(2rem,5vw,3rem);margin:0 0 8px;line-height:1.15}
+.hero .role{color:var(--accent);font-weight:600;font-size:1.15rem;margin:0 0 16px}
+.hero p{max-width:640px;color:var(--muted);font-size:1.05rem;margin:0 0 24px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-block;padding:10px 18px;border-radius:8px;font-weight:600;font-size:.95rem;
+  border:1px solid var(--border);color:var(--text);background:var(--surface)}
+.btn.primary{background:var(--accent);color:var(--accent-text);border-color:var(--accent)}
+.btn:hover{text-decoration:none;opacity:.9}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin:36px 0 0}
+.stat{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:16px}
+.stat b{display:block;font-size:1.6rem}
+.stat span{color:var(--muted);font-size:.9rem}
+section{padding:48px 0}
+h2{font-size:1.6rem;margin:0 0 24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:14px;overflow:hidden;
+  display:flex;flex-direction:column}
+.shot{aspect-ratio:16/9;display:flex;align-items:center;justify-content:center;
+  background:linear-gradient(135deg,var(--chip),var(--surface));color:var(--accent);
+  font-size:2.4rem;font-weight:700;overflow:hidden}
+.shot img{width:100%;height:100%;object-fit:cover;display:block}
+.body{padding:18px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card h3{margin:0;font-size:1.15rem}
+.badge{font-size:.75rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.card p{margin:0;color:var(--muted);font-size:.95rem}
+.card ul{margin:0;padding-left:18px;color:var(--muted);font-size:.92rem}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{background:var(--chip);color:var(--accent);padding:2px 10px;border-radius:999px;font-size:.78rem;font-weight:600}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:6px}
+.links a{font-size:.88rem;font-weight:600;padding:6px 12px;border:1px solid var(--border);border-radius:8px}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.skill{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:16px}
+.skill h3{margin:0 0 8px;font-size:1rem}
+footer{border-top:1px solid var(--border);padding:32px 0;color:var(--muted);text-align:center;font-size:.9rem}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <strong>Mazen Nasr</strong>
+    <div><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <h1>Mazen Mohamed Nasr</h1>
+    <p class="role">Software Engineer · Flutter / Mobile</p>
+    <p>I build production cross-platform mobile apps with Flutter and Dart across HR, healthcare, e-commerce, and booking. I focus on clean, tested, maintainable code using Clean Architecture and BLoC.</p>
+    <div class="btns">
+      <a class="btn primary" href="#projects">View my work</a>
+      <a class="btn" href="CV.pdf">Download CV</a>
+      <a class="btn" href="https://github.com/MazenNasr13">GitHub</a>
+      <a class="btn" href="https://linkedin.com/in/mazen-nasr-5a9678221">LinkedIn</a>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>1,000+</b><span>Downloads (uwork)</span></div>
+      <div class="stat"><b>5+</b><span>Client companies</span></div>
+      <div class="stat"><b>3</b><span>Languages with RTL</span></div>
+      <div class="stat"><b>6</b><span>Apps built</span></div>
+    </div>
+  </div>
+</header>
+
+<section id="projects">
+  <div class="wrap">
+    <h2>Projects</h2>
+    <div class="grid" id="project-grid"></div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <div class="skills" id="skill-grid"></div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2>Get in touch</h2>
+    <p style="color:var(--muted);max-width:560px">I’m open to software engineering roles in mobile development. The best way to reach me is by email.</p>
+    <div class="btns">
+      <a class="btn primary" href="mailto:mazenmohamednasr13@gmail.com">mazenmohamednasr13@gmail.com</a>
+      <a class="btn" href="https://linkedin.com/in/mazen-nasr-5a9678221">LinkedIn</a>
+      <a class="btn" href="https://github.com/MazenNasr13">GitHub</a>
+    </div>
+  </div>
+</section>
+
+<footer>© <span id="year"></span> Mazen Mohamed Nasr</footer>
+
+<script>
+/* ================= EDIT YOUR CONTENT HERE =================
+   - image: path to a screenshot, e.g. "images/uwork.png" (leave "" for a placeholder)
+   - links: fill any of playStore / appStore / github / demo / video; empty ones are hidden
+   ========================================================== */
+const projects = [
+  {
+    name: "uwork – HR Management App",
+    badge: "Production · Company project",
+    image: "",
+    summary: "Cross-platform HR app (mobile and web) with 1,000+ downloads, used by 5+ companies.",
+    points: [
+      "Attendance, clock-in/out, time off, expenses, loans, advances, and approval workflows",
+      "Multi-account support: up to 3 accounts per device with isolated data",
+      "Odoo REST API integration and FCM push notifications; reduced unnecessary API calls",
+      "Arabic, English, and French localization with RTL support"
+    ],
+    tags: ["Flutter","BLoC","Odoo","Firebase","FCM","Clean Architecture"],
+    links: { playStore: "", appStore: "", github: "", demo: "", video: "" }
+  },
+  {
+    name: "MediConnect – Healthcare App",
+    badge: "Graduation project",
+    image: "",
+    summary: "Healthcare app that digitizes medical documents and recommends doctors based on the user’s needs.",
+    points: [
+      "OCR-based medical document digitization",
+      "AI-powered chatbot that generates personalized doctor recommendations",
+      "Google Maps for location-based physician discovery"
+    ],
+    tags: ["Flutter","OCR","AI","Google Maps"],
+    links: { playStore: "", appStore: "", github: "", demo: "", video: "" }
+  },
+  {
+    name: "Multi-Role E-Commerce Platform",
+    badge: "Personal project",
+    image: "",
+    summary: "Full e-commerce flow with separate Customer, Admin, and Supplier experiences.",
+    points: [
+      "Catalog, categories, cart, checkout, and online payments",
+      "Order tracking, wishlist, reviews, and ratings",
+      "Push notifications"
+    ],
+    tags: ["Flutter","REST APIs","Payments","FCM"],
+    links: { playStore: "", appStore: "", github: "", demo: "", video: "" }
+  },
+  {
+    name: "Shootta – Sports Court Booking",
+    badge: "Freelance project",
+    image: "",
+    summary: "Court discovery and booking app with real-time slot availability.",
+    points: [
+      "Search and advanced filtering",
+      "REST API integration for available time slots, slot selection, and favorites",
+      "Custom image gallery with previews and Hero animations"
+    ],
+    tags: ["Flutter","BLoC","REST APIs"],
+    links: { playStore: "", appStore: "", github: "", demo: "", video: "" }
+  },
+  {
+    name: "Cloud Kitchen – Food Service App",
+    badge: "Freelance project",
+    image: "",
+    summary: "Menu management and customer ordering for a food service business.",
+    points: [
+      "Menu management workflows",
+      "Customer order management"
+    ],
+    tags: ["Flutter","REST APIs"],
+    links: { playStore: "", appStore: "", github: "", demo: "", video: "" }
+  },
+  {
+    name: "Locanda – Property Rental Marketplace",
+    badge: "Mentorship program",
+    image: "",
+    summary: "Gulf-focused property rental marketplace built under senior engineering mentorship.",
+    points: [
+      "Listings, search and filtering, property details, and map integration",
+      "Availability calendars and booking workflows",
+      "Host dashboards, authentication, and notifications"
+    ],
+    tags: ["REST APIs","Maps","Authentication"],
+    links: { playStore: "", appStore: "", github: "", demo: "", video: "" }
+  }
+];
+
+const skills = {
+  "Mobile": ["Flutter","Dart","BLoC / Cubit","GoRouter","Localization (RTL)"],
+  "Architecture": ["Clean Architecture","SOLID","OOP","GetIt / Injectable","Freezed"],
+  "Backend & Integration": ["REST APIs","Odoo APIs","Firebase (FCM)","Google Maps","Payments"],
+  "Testing & Release": ["bloc_test","mockito","Android/iOS builds","TestFlight"],
+  "Tools": ["Git / GitHub","Postman","GitHub Copilot","Claude Code"]
+};
+
+const linkLabels = {
+  playStore: "Google Play", appStore: "App Store",
+  github: "GitHub", demo: "Live demo", video: "Video"
+};
+
+function esc(s){
+  return String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+}
+
+document.getElementById("project-grid").innerHTML = projects.map(p => {
+  const shot = p.image
+    ? `<img src="${esc(p.image)}" alt="${esc(p.name)} screenshot" loading="lazy">`
+    : esc(p.name.charAt(0));
+  const links = Object.entries(p.links)
+    .filter(([, url]) => url)
+    .map(([k, url]) => `<a href="${esc(url)}" target="_blank" rel="noopener">${linkLabels[k]}</a>`)
+    .join("");
+  return `
+  <article class="card">
+    <div class="shot">${shot}</div>
+    <div class="body">
+      <span class="badge">${esc(p.badge)}</span>
+      <h3>${esc(p.name)}</h3>
+      <p>${esc(p.summary)}</p>
+      <ul>${p.points.map(x => `<li>${esc(x)}</li>`).join("")}</ul>
+      <div class="tags">${p.tags.map(t => `<span class="tag">${esc(t)}</span>`).join("")}</div>
+      ${links ? `<div class="links">${links}</div>` : ""}
+    </div>
+  </article>`;
+}).join("");
+
+document.getElementById("skill-grid").innerHTML = Object.entries(skills).map(([group, items]) => `
+  <div class="skill">
+    <h3>${esc(group)}</h3>
+    <div class="tags">${items.map(t => `<span class="tag">${esc(t)}</span>`).join("")}</div>
+  </div>`).join("");
+
+document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
