@@ -50,6 +50,8 @@ h2{font-size:1.6rem;margin:0 0 24px}
   background:linear-gradient(135deg,var(--chip),var(--surface));color:var(--accent);
   font-size:2.4rem;font-weight:700;overflow:hidden}
 .shot img{width:100%;height:100%;object-fit:cover;display:block}
+.gallery{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px;background:var(--chip)}
+.gallery img{height:340px;width:auto;flex:none;border-radius:10px;border:1px solid var(--border);scroll-snap-align:start}
 .body{padding:18px;display:flex;flex-direction:column;gap:10px;flex:1}
 .card h3{margin:0;font-size:1.15rem}
 .badge{font-size:.75rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
@@ -172,6 +174,7 @@ const projects = [
     name: "Shootta – Sports Court Booking",
     badge: "Freelance project",
     image: "",
+    images: ["images/shootta-1.png","images/shootta-2.png","images/shootta-3.png","images/shootta-4.png","images/shootta-5.png"],
     summary: "Court discovery and booking app with real-time slot availability.",
     points: [
       "Search and advanced filtering",
@@ -226,16 +229,18 @@ function esc(s){
 }
 
 document.getElementById("project-grid").innerHTML = projects.map(p => {
-  const shot = p.image
-    ? `<img src="${esc(p.image)}" alt="${esc(p.name)} screenshot" loading="lazy">`
-    : esc(p.name.charAt(0));
+  const imgs = (p.images && p.images.length) ? p.images : (p.image ? [p.image] : []);
+  const tag = (src, i) => `<img src="${esc(src)}" alt="${esc(p.name)} screenshot ${i + 1}" loading="lazy">`;
+  const media = imgs.length > 1
+    ? `<div class="gallery">${imgs.map(tag).join("")}</div>`
+    : `<div class="shot">${imgs.length ? tag(imgs[0], 0) : esc(p.name.charAt(0))}</div>`;
   const links = Object.entries(p.links)
     .filter(([, url]) => url)
     .map(([k, url]) => `<a href="${esc(url)}" target="_blank" rel="noopener">${linkLabels[k]}</a>`)
     .join("");
   return `
   <article class="card">
-    <div class="shot">${shot}</div>
+    ${media}
     <div class="body">
       <span class="badge">${esc(p.badge)}</span>
       <h3>${esc(p.name)}</h3>
